@@ -1,0 +1,12 @@
+# Ignore everything by default
+*
+
+# But track these files
+!.gitignore
+!README.md
+!add-dotfile.sh
+!*/
+
+# And track all files in package directories
+!*/*
+
